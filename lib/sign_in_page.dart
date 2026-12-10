@@ -1,20 +1,19 @@
 import 'package:flutter/material.dart';
 import 'barre_menu.dart';
 
-// PAGE 4 : se connecter
-// Sur le web : le formulaire est dans une carte blanche au milieu de la page
+// page se connecter
 class SignInPage extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      backgroundColor: Color(0xFFF5F5F5), // fond gris clair autour de la carte
+      backgroundColor: Color(0xFFF5F5F5),
       appBar: barreMenu(context),
       body: SingleChildScrollView(
         padding: EdgeInsets.symmetric(vertical: 40),
         child: Center(
-          // ===== LA CARTE BLANCHE =====
+          // carte blanche
           child: Container(
-            constraints: BoxConstraints(maxWidth: 440), // comme max-width: 440px en CSS
+            constraints: BoxConstraints(maxWidth: 440), // largeur max
             padding: EdgeInsets.all(40),
             decoration: BoxDecoration(
               color: Colors.white,

@@ -1,26 +1,24 @@
 import 'package:flutter/material.dart';
 import 'barre_menu.dart';
 
-// PAGE 1 : l'écran de démarrage avec le logo
+// page de démarrage
 class SplashPage extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      appBar: barreMenu(context), // la barre de menu en haut
+      appBar: barreMenu(context),
       body: MouseRegion(
-        cursor: SystemMouseCursors.click, // curseur "main" sur toute la page
+        cursor: SystemMouseCursors.click,
         child: GestureDetector(
-          behavior: HitTestBehavior.opaque, // tout l'écran est cliquable
-          // Quand on clique sur la page, on passe à la page suivante
+          behavior: HitTestBehavior.opaque, // toute la page est cliquable
+          // clic = page suivante
           onTap: () {
             Navigator.pushNamed(context, '/onboarding');
           },
 
-          // Stack = on empile les éléments les uns sur les autres
-          // (comme position: absolute en CSS)
           child: Stack(
             children: [
-              // Cercle en haut à droite (il dépasse de l'écran)
+              // cercle en haut à droite
               Positioned(
                 top: -150,
                 right: -120,
@@ -34,7 +32,7 @@ class SplashPage extends StatelessWidget {
                 ),
               ),
 
-              // Cercle en bas à gauche
+              // cercle en bas à gauche
               Positioned(
                 bottom: -250,
                 left: -200,
@@ -48,12 +46,12 @@ class SplashPage extends StatelessWidget {
                 ),
               ),
 
-              // Le logo au centre
+              // logo
               Center(
                 child: Row(
-                  mainAxisSize: MainAxisSize.min, // la ligne prend juste la place nécessaire
+                  mainAxisSize: MainAxisSize.min,
                   children: [
-                    // Rond foncé avec un canapé dedans
+                    // rond avec le canapé
                     Container(
                       width: 70,
                       height: 70,
@@ -63,7 +61,7 @@ class SplashPage extends StatelessWidget {
                       ),
                       child: Icon(Icons.weekend, color: Colors.white, size: 36),
                     ),
-                    SizedBox(width: 16), // espace entre le rond et le texte
+                    SizedBox(width: 16),
                     Text(
                       'Furniture.',
                       style: TextStyle(

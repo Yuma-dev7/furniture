@@ -1,14 +1,13 @@
 import 'package:flutter/material.dart';
 
-// BARRE DE MENU affichée en haut de chaque page.
-// Chaque bouton ouvre directement une page grâce à son adresse (voir main.dart).
+// menu en haut de chaque page
 AppBar barreMenu(BuildContext context) {
   return AppBar(
     backgroundColor: Colors.white,
     elevation: 0,
     scrolledUnderElevation: 0,
-    automaticallyImplyLeading: false, // pas de flèche retour automatique
-    shape: Border(bottom: BorderSide(color: Color(0xFFE0E0E0))), // trait gris en bas
+    automaticallyImplyLeading: false, // pas de flèche retour
+    shape: Border(bottom: BorderSide(color: Color(0xFFE0E0E0))),
     title: Text(
       'Furniture.',
       style: TextStyle(fontWeight: FontWeight.bold, color: Color(0xFF2B2B2B)),

@@ -4,7 +4,7 @@ import 'onboarding_page.dart';
 import 'sign_up_page.dart';
 import 'sign_in_page.dart';
 
-// Point de départ de l'application
+// lancement de l'appli
 void main() {
   runApp(MonApplication());
 }
@@ -13,13 +13,11 @@ class MonApplication extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
-      debugShowCheckedModeBanner: false, // enlève le bandeau "DEBUG"
+      debugShowCheckedModeBanner: false, // sans le bandeau debug
       title: 'Furniture',
       theme: ThemeData(scaffoldBackgroundColor: Colors.white),
 
-      // LES ADRESSES DES PAGES
-      // Dans Chrome on peut taper l'adresse directement, par exemple :
-      //   http://localhost:8080/#/sign-in
+      // les pages et leurs adresses
       routes: {
         '/': (context) => SplashPage(),
         '/onboarding': (context) => OnboardingPage(),

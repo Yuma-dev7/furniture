@@ -1,30 +1,28 @@
 import 'package:flutter/material.dart';
 import 'barre_menu.dart';
 
-// PAGE 3 : créer un compte
-// Sur le web : le formulaire est dans une carte blanche au milieu de la page
+// page créer un compte
 class SignUpPage extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      backgroundColor: Color(0xFFF5F5F5), // fond gris clair autour de la carte
+      backgroundColor: Color(0xFFF5F5F5),
       appBar: barreMenu(context),
-      // SingleChildScrollView = la page peut défiler si la fenêtre est trop petite
       body: SingleChildScrollView(
         padding: EdgeInsets.symmetric(vertical: 40),
         child: Center(
-          // ===== LA CARTE BLANCHE =====
+          // carte blanche
           child: Container(
-            constraints: BoxConstraints(maxWidth: 440), // comme max-width: 440px en CSS
+            constraints: BoxConstraints(maxWidth: 440), // largeur max
             padding: EdgeInsets.all(40),
             decoration: BoxDecoration(
               color: Colors.white,
               borderRadius: BorderRadius.circular(20),
             ),
             child: Column(
-              crossAxisAlignment: CrossAxisAlignment.start, // tout est aligné à gauche
+              crossAxisAlignment: CrossAxisAlignment.start,
               children: [
-                // ===== TITRE =====
+                // titre
                 Center(
                   child: Text(
                     'Create Account',
@@ -41,24 +39,24 @@ class SignUpPage extends StatelessWidget {
                 ),
                 SizedBox(height: 30),
 
-                // ===== CHAMP NAME =====
+                // champ name
                 Text('Name', style: TextStyle(fontSize: 14)),
                 SizedBox(height: 8),
                 TextField(
                   decoration: InputDecoration(
                     hintText: 'John Doe',
                     hintStyle: TextStyle(color: Color(0xFFA0A0A0), fontSize: 14),
-                    filled: true, // fond coloré
+                    filled: true,
                     fillColor: Color(0xFFF2F2F2),
                     border: OutlineInputBorder(
                       borderRadius: BorderRadius.circular(12),
-                      borderSide: BorderSide.none, // pas de bordure
+                      borderSide: BorderSide.none,
                     ),
                   ),
                 ),
                 SizedBox(height: 18),
 
-                // ===== CHAMP EMAIL =====
+                // champ email
                 Text('Email', style: TextStyle(fontSize: 14)),
                 SizedBox(height: 8),
                 TextField(
@@ -75,17 +73,17 @@ class SignUpPage extends StatelessWidget {
                 ),
                 SizedBox(height: 18),
 
-                // ===== CHAMP PASSWORD =====
+                // champ password
                 Text('Password', style: TextStyle(fontSize: 14)),
                 SizedBox(height: 8),
                 TextField(
-                  obscureText: true, // cache les lettres tapées
+                  obscureText: true,
                   decoration: InputDecoration(
                     hintText: '****************',
                     hintStyle: TextStyle(color: Color(0xFFA0A0A0), fontSize: 14),
                     filled: true,
                     fillColor: Color(0xFFF2F2F2),
-                    suffixIcon: Icon(Icons.visibility_off_outlined, color: Color(0xFF3D3D3D)), // l'œil barré à droite
+                    suffixIcon: Icon(Icons.visibility_off_outlined, color: Color(0xFF3D3D3D)),
                     border: OutlineInputBorder(
                       borderRadius: BorderRadius.circular(12),
                       borderSide: BorderSide.none,
@@ -94,10 +92,10 @@ class SignUpPage extends StatelessWidget {
                 ),
                 SizedBox(height: 16),
 
-                // ===== CASE "AGREE WITH TERMS" =====
+                // case agree with terms
                 Row(
                   children: [
-                    // La case cochée (juste dessinée)
+                    // la case cochée
                     Container(
                       width: 20,
                       height: 20,
@@ -117,7 +115,7 @@ class SignUpPage extends StatelessWidget {
                 ),
                 SizedBox(height: 30),
 
-                // ===== BOUTON SIGN UP =====
+                // bouton sign up
                 MouseRegion(
                   cursor: SystemMouseCursors.click,
                   child: GestureDetector(
@@ -125,7 +123,7 @@ class SignUpPage extends StatelessWidget {
                       Navigator.pushNamed(context, '/sign-in');
                     },
                     child: Container(
-                      width: double.infinity, // toute la largeur de la carte
+                      width: double.infinity,
                       height: 56,
                       alignment: Alignment.center,
                       decoration: BoxDecoration(
@@ -138,20 +136,20 @@ class SignUpPage extends StatelessWidget {
                 ),
                 SizedBox(height: 34),
 
-                // ===== LIGNE "OR SIGN UP WITH" =====
+                // ligne or sign up with
                 Row(
                   children: [
-                    Expanded(child: Container(height: 1, color: Color(0xFFE0E0E0))), // trait gauche
+                    Expanded(child: Container(height: 1, color: Color(0xFFE0E0E0))),
                     Padding(
                       padding: EdgeInsets.symmetric(horizontal: 12),
                       child: Text('Or sign up with', style: TextStyle(fontSize: 13, color: Color(0xFF8A8A8A))),
                     ),
-                    Expanded(child: Container(height: 1, color: Color(0xFFE0E0E0))), // trait droit
+                    Expanded(child: Container(height: 1, color: Color(0xFFE0E0E0))),
                   ],
                 ),
                 SizedBox(height: 34),
 
-                // ===== BOUTONS RÉSEAUX SOCIAUX =====
+                // boutons réseaux sociaux
                 Row(
                   mainAxisAlignment: MainAxisAlignment.center,
                   children: [
